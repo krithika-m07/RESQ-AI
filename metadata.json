@@ -1,0 +1,6 @@
+{
+  "name": "RESQ AI — Disaster Intelligence & Response System",
+  "description": "AI-assisted disaster assessment prototype featuring image analysis, five specialized AI agents, interactive geospatial visualization, and response planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
